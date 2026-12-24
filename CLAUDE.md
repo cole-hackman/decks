@@ -33,12 +33,23 @@ pnpm test && pnpm typecheck && pnpm lint
 pnpm e2e
 ```
 
+Run the `pnpm` lines under Node 20 or 22 (vitest fails under Node 26). `pnpm e2e` uses port 1420
+and reuses any server already there, so it can test another checkout; the
+[verify skill](.claude/skills/verify/SKILL.md) runs the same specs on its own server and says how
+to check a change.
+
 `cargo fmt` was missing from this list until CI failed on it. The list has to match what CI
 actually runs, or following it exactly still ships a red build.
 
 And: the feature is reachable from the UI (never tests-only), `docs/STATUS.md` and
 `docs/JOURNAL.md` are updated **in the same commit** as the code, and any behaviour change is
 reflected in the relevant `docs/*.md`.
+
+## Run
+
+`pnpm install`, then `pnpm dev` (or `./scripts/dev.sh`, which does both) opens the desktop app.
+
+Ship policy: TODO(Cole)
 
 ## Non-negotiables
 
