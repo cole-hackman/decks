@@ -49,7 +49,12 @@ reflected in the relevant `docs/*.md`.
 
 `pnpm install`, then `pnpm dev` (or `./scripts/dev.sh`, which does both) opens the desktop app.
 
-Ship policy: TODO(Cole)
+## Ship policy (default set 2026-12-24; Cole to edit)
+- Without asking: commit, push a branch, open a PR. Merge it once CI and `/verify` pass, for docs and tests only.
+- Ask first: merging a change to app code; any run against a real `master.db` or music library.
+- Never: `scripts/release.sh`, a tag or a published build without Cole asking; force-push to `main`.
+- Deploys: nothing deploys from this repo.
+- Project status: inactive since 2026-12 (Cole). Do not start upkeep work here unasked.
 
 ## Non-negotiables
 
