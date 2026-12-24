@@ -1,5 +1,9 @@
 # Status
 
+## 2026-12-24 — Verify skill
+
+- Agents check changes with `.claude/skills/verify/SKILL.md`. No app behavior changed.
+
 ## 2026-11-23 — Guards on destructive paths
 
 - Chat: the assistant session loads only the bundled rekordagent tools. User settings, other MCP servers and built-in tools are not loaded, and anything off the allowlist is declined.

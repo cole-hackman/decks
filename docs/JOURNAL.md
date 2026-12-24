@@ -3172,3 +3172,16 @@ Tighten what can move, replace or delete files. No schema change, nothing writte
 - Music folders: `/`, a home folder, anything containing one and whole volumes are not accepted.
 - Moves: Move & Rename and the quarantine share one move that never overwrites and compares a cross-volume copy byte for byte before removing the original.
 - Find Unused Files: deleting moves files into the deleted-audio quarantine, only inside the configured music folders.
+
+## Session — 2026-12-24 — Verify skill for agents
+
+### Plan
+Give agents one way to check their own work. No app code changed.
+
+### Shipped
+- `.claude/skills/verify/SKILL.md` and `apps/desktop/playwright.verify.config.ts`: the e2e specs on a separate port, a screenshot per spec, no internet in the browser.
+
+### Found
+- Vitest fails under Node 26 (`localStorage`); passes under Node 20, which CI uses.
+- With no committed `Cargo.lock`, cargo picked `cargo-platform` 0.3.5, which needs rustc 1.97.
+
