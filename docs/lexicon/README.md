@@ -45,7 +45,7 @@ Every feature entry follows the same shape so `PARITY.md` stays derivable from t
 ## Sourcing and copyright
 
 Written from the official Lexicon manual (95 sections), supplied by the project owner, plus eight
-Lexicon UI screenshots in [`../lexicon_feats/`](../lexicon_feats/).
+Lexicon UI screenshots. The screenshots are not committed either: `docs/lexicon_feats/` is gitignored.
 
 **The manual itself is not committed.** It is Lexicon's copyrighted documentation and this
 repository is public and GPL-3.0. `docs/lexicon/source/` is gitignored; drop the manual there in a

@@ -57,3 +57,4 @@ fixtures/audio-dupes/
 fixtures/pdb/
 # Lexicon manual (copyrighted third-party documentation — do not commit)
 docs/lexicon/source/
+docs/lexicon_feats/

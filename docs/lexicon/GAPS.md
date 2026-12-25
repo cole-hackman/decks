@@ -5,7 +5,7 @@ What is **not** fully captured, and where to look when it matters.
 ## Method
 
 Written from the official Lexicon manual (95 top-level sections, ~4,100 lines) supplied by the
-project owner, plus the eight UI screenshots in `docs/lexicon_feats/`.
+project owner, plus eight UI screenshots (not committed; `docs/lexicon_feats/` is gitignored).
 
 `lexicondj.com` is unreachable from the Claude Code remote environment — the egress proxy returns
 `CONNECT tunnel failed, response 403` for that host, and `WebFetch` 403s universally. GitHub and
